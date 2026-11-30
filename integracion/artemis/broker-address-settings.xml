@@ -1,0 +1,5 @@
+         <address-setting match="jra_amq_estado_cuenta">
+            <dead-letter-address>DLQ</dead-letter-address>
+            <redelivery-delay>5000</redelivery-delay>
+            <max-delivery-attempts>10</max-delivery-attempts>
+         </address-setting>

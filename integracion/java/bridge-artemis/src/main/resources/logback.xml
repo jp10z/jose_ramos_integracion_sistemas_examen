@@ -1,0 +1,26 @@
+<configuration>
+    <property name="LOG_DIR" value="${AUKAN_LOG_DIR:-C:/AukanGym/logs}"/>
+
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <charset>${stdout.encoding:-UTF-8}</charset>
+            <pattern>%d{HH:mm:ss.SSS} %-5level %logger{0} : %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <appender name="ARCHIVO" class="ch.qos.logback.core.FileAppender">
+        <file>${LOG_DIR}/bridge-artemis.log</file>
+        <append>true</append>
+        <encoder>
+            <charset>UTF-8</charset>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level %logger{0} : %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <logger name="org.apache.activemq" level="WARN"/>
+
+    <root level="INFO">
+        <appender-ref ref="STDOUT"/>
+        <appender-ref ref="ARCHIVO"/>
+    </root>
+</configuration>

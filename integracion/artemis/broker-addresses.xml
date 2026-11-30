@@ -1,0 +1,6 @@
+         <address name="jra_amq_estado_cuenta">
+            <multicast>
+               <queue name="jra-control-acceso.jra-control-acceso"/>
+               <queue name="jra-agenda.jra-agenda"/>
+            </multicast>
+         </address>

@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+**/.gradle/
+integracion/java/**/build/
+
+# .NET
+integracion/msmq/**/bin/
+integracion/msmq/**/obj/
+integracion/msmq/dist/
+.vs/
+*.user
+
+# IDE y editores
+.idea/
+*.iml
+.vscode/
+out/
+
+# Logs y sistema operativo
+*.log
+Thumbs.db
+.DS_Store

@@ -1,0 +1,20 @@
+[versions]
+jms-api  = "3.1.0"
+artemis  = "2.41.0"
+jaxb-api = "4.0.2"
+jaxb-imp = "4.0.5"
+gson     = "2.13.1"
+logback  = "1.5.18"
+slf4j    = "2.0.17"
+
+[libraries]
+jakarta-jms-api  = { module = "jakarta.jms:jakarta.jms-api", version.ref = "jms-api" }
+artemis-client   = { module = "org.apache.activemq:artemis-jakarta-client", version.ref = "artemis" }
+jakarta-jaxb-api = { module = "jakarta.xml.bind:jakarta.xml.bind-api", version.ref = "jaxb-api" }
+jaxb-runtime     = { module = "org.glassfish.jaxb:jaxb-runtime", version.ref = "jaxb-imp" }
+gson             = { module = "com.google.code.gson:gson", version.ref = "gson" }
+slf4j-api        = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
+logback-classic  = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+
+[bundles]
+logging = ["slf4j-api", "logback-classic"]

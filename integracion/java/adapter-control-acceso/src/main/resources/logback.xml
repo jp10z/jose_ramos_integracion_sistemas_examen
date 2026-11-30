@@ -1,0 +1,14 @@
+<configuration>
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <charset>${stdout.encoding:-UTF-8}</charset>
+            <pattern>%d{HH:mm:ss.SSS} %-5level %logger{0} : %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <logger name="org.apache.activemq" level="WARN"/>
+
+    <root level="INFO">
+        <appender-ref ref="STDOUT"/>
+    </root>
+</configuration>

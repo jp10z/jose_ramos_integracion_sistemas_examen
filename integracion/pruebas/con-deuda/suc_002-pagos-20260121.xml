@@ -1,0 +1,14 @@
+<Pagos fecha="2026-01-21">
+    <Pago>
+        <Rut>5222333-3</Rut>
+        <Monto>5000</Monto>
+        <FormaPago>EF</FormaPago>
+    </Pago>
+    <Pago>
+        <Rut>16222333-3</Rut>
+        <Monto>5000</Monto>
+        <FormaPago>TD</FormaPago>
+        <CodigoAutorizacion>771201</CodigoAutorizacion>
+        <Tarjeta>4410</Tarjeta>
+    </Pago>
+</Pagos>
